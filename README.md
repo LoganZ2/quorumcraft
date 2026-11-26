@@ -14,6 +14,7 @@ It pairs a reusable, zero-floating-point 128-bit integer Quadratic Funding libra
 |---|---|
 | Network / Chain ID | `onyx-1` (`https://rpc.onyx.testnets.gno.land:443`) |
 | Live Interactive Web Portal | `https://loganz2.github.io/quorumcraft/` |
+| HD Demo Video (`.mp4`, 71s) | `https://loganz2.github.io/quorumcraft/demo/quorumcraft-demo.mp4` |
 | Deployer Address | `g1v4wuqfzakzpty87t0njkcjtx8yte4v5d8v69tj` |
 | Pure Package (`p/qfmath`) | `gno.land/p/g1v4wuqfzakzpty87t0njkcjtx8yte4v5d8v69tj/qfmath` |
 | Stateful Realm (`r/quorumcraft`) | `gno.land/r/g1v4wuqfzakzpty87t0njkcjtx8yte4v5d8v69tj/quorumcraft` |
