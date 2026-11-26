@@ -88,14 +88,20 @@ Designed for reuse by any Gno.land DAO or public-goods realm with **zero floatin
 
 ---
 
-## 3. Companion Web Portal (`web/`)
+## 3. Companion Web Portal (`web/` & GitHub Pages)
 
-Zero-build static ES modules ready for GitHub Pages:
-- **Live Onyx-1 RPC Status & `vm/qrender` Queries (`web/gnoRpc.js`)**: Connects live to `https://rpc.onyx.testnets.gno.land:443` with graceful local realm mirror fallback.
-- **Treasury & Rounds Overview**: Live KPI strip, round selector, interactive SVG Direct-vs-Matched chart with Standard QF baseline overlay, and anti-collusion audit table.
-- **Pairwise-QF Anti-Collusion Lab**: Real-time `BigInt` mirror of `p/qfmath` with sliders and presets demonstrating sybil ring neutralization.
-- **Milestone Escrow Stepper**: Interactive 5-stage escrow inspector with live proof submission, quorum attestation, atomic release, and dispute slashing simulation.
-- **On-Chain `Render()` Explorer & `gnokey` CLI Builder**: Live `vm/qrender` preview plus one-click copyable `gnokey maketx call` commands for every realm function.
+Live Demo: **`https://loganz2.github.io/quorumcraft/`**
+
+Zero-build static ES modules designed in a Swiss institutional editorial ledger aesthetic (warm archival paper, crisp 1px architectural grid, Gnoscan-style tabular precision figures, zero external JS dependencies):
+- **Live Onyx-1 RPC Status, `vm/qpkgmeta_json` & `vm/qrender` (`web/gnoRpc.js`)**: Connects live to `https://rpc.onyx.testnets.gno.land:443` with verified on-chain package receipts (`#1,420,219` & `#1,420,220`) and exact local realm mirror fallback while in Onyx-1's `inert` approver queue.
+- **Ledger & Rounds Overview**: Live KPI strip, round switcher, Economist/FT-grade SVG Direct-vs-Matched allocation chart with Standard CLR QF baseline markers, and anti-collusion audit table.
+- **Pairwise-QF Anti-Collusion Lab**: Real-time `BigInt` 1:1 mirror of `gno/p/qfmath` with sliders and scenarios demonstrating sybil ring neutralization.
+- **Milestone Escrow Inspector**: Interactive 5-stage quorum stepper with live deliverable proof submission, attestation voting, atomic `banker.SendCoins` release, and sponsor dispute slashing.
+- **On-Chain `Render()` Explorer & `gnokey` CLI Builder**: Live `vm/qrender` preview plus one-click copyable `gnokey maketx call` commands for all 11 crossing realm functions.
+
+![QuorumCraft Treasury Ledger](docs/screenshots/01-ledger.png)
+![QuorumCraft Pairwise-QF Anti-Collusion Lab](docs/screenshots/03-collusion-lab.png)
+![QuorumCraft Milestone Escrow Simulator](docs/screenshots/04-milestone-escrow.png)
 
 ---
 
